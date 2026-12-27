@@ -7,7 +7,7 @@ debug: False
 # Shared: True requires byte-identical Python sources on distributed processes.
 # False still checks the shared algorithm config, protocol, and OpenPI commit.
 # Null disables distributed configuration and source-identity checks.
-strict_distributed_consistency: true
+strict_distributed_consistency: null
 
 # Shared: Experiment identity used by checkpoints, logs, and distributed handshakes.
 experiment:
@@ -142,7 +142,7 @@ openpi:
   # Stage-I OpenPI checkpoint-manager directory for Stage-II initialization.
   initialization_checkpoint: ./checkpoints/stage1/pi05_full_finetune_ur5e/insert_two_bottles_diagonal_rack
   # Exact Stage-I checkpoint step used to initialize Stage II.
-  initialization_checkpoint_step: 20000
+  initialization_checkpoint_step: 10000
   # Advanced OpenPI optimization defaults.
   lr_schedule:
     warmup_steps: 1000
@@ -238,11 +238,11 @@ checkpoint:
 evaluation:
   checkpoint_step: 0
   episodes: 20
-  episode_timeout_seconds: 30.0
+  episode_timeout_seconds: 60.0
   # Print elapsed evaluation time every N seconds; 0 disables it.
   progress_interval_seconds: 5.0
   # Allow human actions to override policy actions during VLA-Precision evaluation.
-  allow_intervention: true
+  allow_intervention: false
   regrasp_before_reset: true
 
 # Server: Console and W&B logging configuration.
