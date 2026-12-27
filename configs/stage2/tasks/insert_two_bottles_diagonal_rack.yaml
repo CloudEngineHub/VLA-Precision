@@ -110,7 +110,7 @@ data:
   lerobot_repo_id: scylearning/insert_two_bottles_diagonal_rack_20260706_v01
   state_key: observation.state
   # Zero-based state columns materialized before sampling.
-  state_indices: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  state_indices: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 5]
   action_key: action
   # Zero-based action columns materialized before sampling.
   action_indices: [0, 1, 2, 3, 4, 5, 6]
